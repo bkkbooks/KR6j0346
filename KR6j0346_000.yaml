@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0346/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 聖金剛手菩薩一百八名梵讚
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1131.xml
+    old_id: T20n1131
+hash: sha256:ce632385f189006964343ee2e5b8d7b5ce351ff3f2fe3f3fc7dbd15a6b76ed5b
