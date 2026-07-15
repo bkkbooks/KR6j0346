@@ -542,6 +542,7 @@ markers:
   - {type: indent, offset: 833, content: 　, id: KR6j0346_T_001-bkkind32}
   - {type: xml-element, offset: 835, content: '', id: KR6j0346_T_001-bkkxmlele417, name: note, role: open, attrs: {place: inline}}
   - {type: xml-element, offset: 836, content: '', id: KR6j0346_T_001-bkkxmlele418, name: note, role: close, attrs: {place: inline}}
+  - {type: substitution, offset: 837, original: 駄, replacement: 馱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20819}}
   - {type: xml-element, offset: 840, content: '', id: KR6j0346_T_001-bkkxmlele419, name: note, role: open, attrs: {place: inline}}
   - {type: xml-element, offset: 841, content: '', id: KR6j0346_T_001-bkkxmlele420, name: note, role: close, attrs: {place: inline}}
   - {type: xml-element, offset: 843, content: '', id: KR6j0346_T_001-bkkxmlele421, name: note, role: open, attrs: {place: inline}}
@@ -892,6 +893,7 @@ markers:
   - {type: xml-element, offset: 1335, content: '', id: pT20p0570b2805_end, name: p, role: close, attrs: {'cb:type': dharani, 'xml:id': pT20p0570b2805, 'cb:place': inline}}
   - {type: line-break, offset: 1335, content: '', id: KR6j0346_T_001-0570c03, ed: T, 'n': 0570c03}
   - {type: xml-element, offset: 1339, content: '', id: pT20p0570c0305, name: p, role: open, attrs: {'cb:type': dharani, 'xml:id': pT20p0570c0305, 'cb:place': inline}}
+  - {type: substitution, offset: 1339, original: 壹, replacement: 一, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20157}}
   - {type: xml-element, offset: 1341, content: '', id: KR6j0346_T_001-bkkxmlele691, name: note, role: open, attrs: {place: inline}}
   - {type: xml-element, offset: 1342, content: '', id: KR6j0346_T_001-bkkxmlele692, name: note, role: close, attrs: {place: inline}}
   - {type: xml-element, offset: 1345, content: '', id: KR6j0346_T_001-bkkxmlele693, name: note, role: open, attrs: {place: inline}}
@@ -989,4 +991,4 @@ markers:
   - {type: xml-element, offset: 1487, content: '', id: pT20p0570c0705_end, name: p, role: close, attrs: {'cb:type': dharani, 'xml:id': pT20p0570c0705, 'cb:place': inline}}
   - {type: line-break, offset: 1487, content: '', id: KR6j0346_T_001-0570c11, ed: T, 'n': 0570c11}
   back: []
-hash: sha256:d278952a9b2674f3f0401e480b01558690d48d9bb4ecfc4fe3713748ee02bca4
+hash: sha256:8fdaedc94caed3d5e66ec84eb9dc4ef616fc0942e0008e11c4d806ec119725b3

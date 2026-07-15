@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0346/v1
 canonical_location: https://kanripo.org/bkk/KR6j0346/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 聖金剛手菩薩一百八名梵讚
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0346_000.yaml, hash: 'sha256:ce632385f189006964343ee2e5b8d7b5ce351ff3f2fe3f3fc7dbd15a6b76ed5b'}
-  - {seq: 1, filename: KR6j0346_001.yaml, hash: 'sha256:fe359c24e32a3aaee39857ab35510c1a52da3f69209f4f1f8f1a1389ad2b02ea'}
+  - {seq: 1, filename: KR6j0346_001.yaml, hash: 'sha256:54597a9d92b3926223e6a7e3e97c171a8cb1574f06176a9a51077e3d7786ad30'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0346_000.markers.yaml, hash: 'sha256:88425759a06a7a8f7debcc3e52e3391ad8897a05f8b506b5c947e39477055bfe'}
-  - {seq: 1, role: markers, filename: assets/KR6j0346_001.markers.yaml, hash: 'sha256:d278952a9b2674f3f0401e480b01558690d48d9bb4ecfc4fe3713748ee02bca4'}
+  - {seq: 1, role: markers, filename: assets/KR6j0346_001.markers.yaml, hash: 'sha256:8fdaedc94caed3d5e66ec84eb9dc4ef616fc0942e0008e11c4d806ec119725b3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -246,4 +246,7 @@ table_of_contents:
   label: 20 會
   type: mulu
   level: 1
-hash: sha256:42b410774580598b666cd98ddd5e2b1973830813b4bc97779abf2057cb0c4cb7
+hash: sha256:b908281a4dc1213eb3936675abf4a395901ed364f92207f68afb2755ef90237b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
